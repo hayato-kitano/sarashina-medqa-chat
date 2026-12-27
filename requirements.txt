@@ -1,0 +1,7 @@
+streamlit>=1.50
+ctranslate2==4.9.5
+tokenizers>=0.21
+huggingface_hub>=0.30
+numpy>=1.26
+pandas>=2.2
+altair>=5.0
