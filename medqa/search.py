@@ -63,7 +63,8 @@ class Chunk:
 
     @property
     def prompt_text(self) -> str:
-        return f"{self.heading}\n{self.text}"
+        # 箇条書きで始まる節だけ見出しを付ける（付けると見出しも回答に写されやすいため）
+        return f"{self.heading}\n{self.text}" if self.text.startswith("- ") else self.text
 
 
 @dataclass(frozen=True)
